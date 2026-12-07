@@ -27,7 +27,7 @@ Las pruebas de integración levantan su propio PostgreSQL 17 temporal con Testco
 
 - Esquema: migraciones por módulo en `src/main/resources/db/migration` (`V1` a `V7`).
 - Datos de prueba: `src/main/resources/db/datos-prueba`, solo en el perfil `dev` (perfil por defecto en desarrollo).
-- Documentación del modelo: [`documentos/modelo-datos.md`](../documentos/modelo-datos.md).
+- Documentación del modelo: [`documentos/modelo-datos.docx`](../documentos/modelo-datos.docx).
 
 ## Organización del código
 
