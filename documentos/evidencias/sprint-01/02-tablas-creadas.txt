@@ -1,0 +1,27 @@
+﻿      table_name       
+-----------------------
+ asignacion_offline
+ auditoria
+ autorizacion_offline
+ categoria
+ detalle_transferencia
+ detalle_venta
+ devolucion
+ dispositivo_pos
+ evento_outbox
+ intento_pago
+ inventario
+ marca
+ movimiento_inventario
+ operacion_offline
+ pedido
+ producto
+ reserva_stock
+ rol
+ transferencia
+ ubicacion
+ unidad_serializada
+ usuario
+ venta
+(23 rows)
+

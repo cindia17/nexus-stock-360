@@ -1,0 +1,4 @@
+﻿Intento de borrar un movimiento del historial:
+delete from movimiento_inventario where movimiento_id = 1;
+ERROR:  La tabla movimiento_inventario es un historial inmutable: no se permite DELETE.
+CONTEXT:  PL/pgSQL function impedir_modificacion_historial() line 3 at RAISE

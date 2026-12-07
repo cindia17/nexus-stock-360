@@ -23,29 +23,7 @@ jobs:
       run:
         working-directory: backend
 
-    # Base de datos real para las pruebas de integración
-    services:
-      postgres:
-        image: postgres:17-alpine
-        env:
-          POSTGRES_DB: nexus_stock
-          POSTGRES_USER: nexus
-          POSTGRES_PASSWORD: nexus_ci
-        ports:
-          - 5432:5432
-        options: >-
-          --health-cmd "pg_isready -U nexus -d nexus_stock"
-          --health-interval 5s
-          --health-timeout 3s
-          --health-retries 10
-
-    # Credenciales solo para la base temporal de CI
-    env:
-      POSTGRES_DB: nexus_stock
-      POSTGRES_USER: nexus
-      POSTGRES_PASSWORD: nexus_ci
-      POSTGRES_PORT: 5432
-
+    # Las pruebas levantan su propio PostgreSQL con Testcontainers (Docker viene en el runner).
     steps:
       - uses: actions/checkout@v5
 

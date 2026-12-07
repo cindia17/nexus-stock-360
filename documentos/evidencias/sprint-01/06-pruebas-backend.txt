@@ -1,0 +1,12 @@
+﻿-------------------------------------------------------------------------------
+Test set: cl.nexusstock.backend.BackendApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 12.67 s -- in cl.nexusstock.backend.BackendApplicationTests
+-------------------------------------------------------------------------------
+Test set: cl.nexusstock.backend.basedatos.ReglasIntegridadTest
+-------------------------------------------------------------------------------
+Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.750 s -- in cl.nexusstock.backend.basedatos.ReglasIntegridadTest
+-------------------------------------------------------------------------------
+Test set: cl.nexusstock.backend.estado.EstadoControllerTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.467 s -- in cl.nexusstock.backend.estado.EstadoControllerTest

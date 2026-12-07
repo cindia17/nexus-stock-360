@@ -1,0 +1,26 @@
+﻿       sku        |                      nombre                      |   ubicacion    | cantidad_fisica | cantidad_reservada 
+------------------+--------------------------------------------------+----------------+-----------------+--------------------
+ ACC-DAD-EXL110   | Cuerdas para guitarra eléctrica D'Addario EXL110 | Bodega Central |             120 |                  0
+ ACC-DAD-EXL110   | Cuerdas para guitarra eléctrica D'Addario EXL110 | Tienda Central |              40 |                  0
+ ACC-DUN-PUAS12   | Púas Dunlop Tortex 0,73 mm (12 unidades)         | Bodega Central |              60 |                  0
+ ACC-DUN-PUAS12   | Púas Dunlop Tortex 0,73 mm (12 unidades)         | Tienda Central |              25 |                  0
+ ACC-ERN-SLINKY   | Cuerdas Ernie Ball Regular Slinky                | Bodega Central |             100 |                  0
+ ACC-ERN-SLINKY   | Cuerdas Ernie Ball Regular Slinky                | Tienda Central |              35 |                  0
+ ACC-VIC-5A       | Baquetas Vic Firth American Classic 5A           | Bodega Central |              30 |                  0
+ ACC-VIC-5A       | Baquetas Vic Firth American Classic 5A           | Tienda Central |              15 |                  0
+ AMP-MAR-MG30     | Amplificador Marshall MG30GFX                    | Bodega Central |               4 |                  0
+ AMP-MAR-MG30     | Amplificador Marshall MG30GFX                    | Tienda Central |               2 |                  0
+ BAJ-IBA-SR300    | Bajo eléctrico Ibanez SR300E                     | Bodega Central |               1 |                  0
+ BAJ-IBA-SR300    | Bajo eléctrico Ibanez SR300E                     | Tienda Central |               1 |                  0
+ BAT-PEA-ROADSHOW | Batería acústica Pearl Roadshow 5 cuerpos        | Bodega Central |               1 |                  0
+ GUI-FEN-STRAT    | Guitarra eléctrica Fender Stratocaster Player    | Bodega Central |               1 |                  0
+ GUI-FEN-STRAT    | Guitarra eléctrica Fender Stratocaster Player    | Tienda Central |               2 |                  0
+ GUI-GIB-LP       | Guitarra eléctrica Gibson Les Paul Standard      | Tienda Central |               1 |                  0
+ GUI-YAM-C40      | Guitarra clásica Yamaha C40                      | Bodega Central |              10 |                  0
+ GUI-YAM-C40      | Guitarra clásica Yamaha C40                      | Tienda Central |               6 |                  0
+ TEC-ROL-FP30     | Piano digital Roland FP-30X                      | Bodega Central |               1 |                  0
+ TEC-ROL-FP30     | Piano digital Roland FP-30X                      | Tienda Central |               1 |                  0
+ TEC-YAM-PSR      | Teclado Yamaha PSR-E383                          | Bodega Central |               5 |                  0
+ TEC-YAM-PSR      | Teclado Yamaha PSR-E383                          | Tienda Central |               3 |                  0
+(22 rows)
+

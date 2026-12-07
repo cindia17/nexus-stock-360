@@ -18,8 +18,16 @@ Las credenciales se leen del archivo `.env` de la raíz; no se escriben en el c�
 ## Pruebas
 
 ```bash
-./mvnw test
+./mvnw verify
 ```
+
+Las pruebas de integración levantan su propio PostgreSQL 17 temporal con Testcontainers (requiere Docker Desktop abierto); nunca tocan la base de desarrollo.
+
+## Base de datos
+
+- Esquema: migraciones por módulo en `src/main/resources/db/migration` (`V1` a `V7`).
+- Datos de prueba: `src/main/resources/db/datos-prueba`, solo en el perfil `dev` (perfil por defecto en desarrollo).
+- Documentación del modelo: [`documentos/modelo-datos.md`](../documentos/modelo-datos.md).
 
 ## Organización del código
 

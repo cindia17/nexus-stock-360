@@ -179,6 +179,7 @@ Como la integración continua no puede hacerse sin publicar el repositorio, HE-0
 |---|---|
 | Puerto 8080 ocupado por otro proyecto | Backend movido al puerto 8090 (configurable) |
 | Docker Desktop cerrado al iniciar | Se abrió manualmente; queda como paso inicial de cada sesión |
+| GitHub Actions no ejecuta los trabajos: «account is locked due to a billing issue» (primera ejecución, 06-12-2026) | El flujo de CI ya está en el repositorio; HE-04 queda bloqueada hasta regularizar la facturación de la cuenta. Mientras tanto, las pruebas se ejecutan localmente antes de cada commit |
 
 ---
 

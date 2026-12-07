@@ -1,0 +1,4 @@
+﻿Intento de dejar stock negativo:
+update inventario set cantidad_fisica = -1 where inventario_id = 1;
+ERROR:  new row for relation "inventario" violates check constraint "ck_inventario_reserva_no_supera_fisico"
+DETAIL:  Failing row contains (1, 1, 1, -1, 0, 2026-12-06 23:27:45.037538-03).

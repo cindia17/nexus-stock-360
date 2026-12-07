@@ -1,0 +1,12 @@
+﻿ installed_rank | version |     description      | success 
+----------------+---------+----------------------+---------
+              1 | 1       | funciones comunes    | t
+              2 | 2       | seguridad            | t
+              3 | 3       | catalogo             | t
+              4 | 4       | inventario           | t
+              5 | 5       | ventas y pagos       | t
+              6 | 6       | contingencia offline | t
+              7 | 7       | auditoria y eventos  | t
+              8 |         | datos prueba         | t
+(8 rows)
+
