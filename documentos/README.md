@@ -4,6 +4,7 @@ Evidencia del trabajo con Scrum y documentación técnica de NEXUS STOCK 360.
 
 | Documento | Contenido |
 |---|---|
+| [`plan-informes.md`](plan-informes.md) | Calendario de informes de avance (cada 3 semanas) |
 | [`backlog.md`](backlog.md) | Product Backlog actualizado con el estado de cada historia |
 | [`bitacora.md`](bitacora.md) | Bitácora diaria (Daily Scrum) |
 | [`sprints/`](sprints/) | Registro de cada sprint: planificación, tareas, revisión, retrospectiva y métricas |

@@ -8,7 +8,7 @@ Fuente: informe general V4.1, sección 17.5. Se actualiza al final de cada sprin
 | ID | Historia de usuario | Épica | Prioridad | Pts | Sprint | Estado |
 |---|---|---|---|---|---|---|
 | HE-01 | Como responsable del desarrollo, quiero el repositorio y el entorno Docker Compose para trabajar de forma reproducible. | E1 Plataforma | Must | 3 | S0 | Terminada |
-| HE-04 | Como responsable del desarrollo, quiero integración continua (GitHub Actions) que compile y pruebe cada cambio. | E1 Plataforma | Must | 2 | Al publicar el repositorio | Pendiente |
+| HE-04 | Como responsable del desarrollo, quiero integración continua (GitHub Actions) que compile y pruebe cada cambio. | E1 Plataforma | Must | 2 | S0 (cierre) | En curso |
 | HE-02 | Como responsable del desarrollo, quiero el esquema PostgreSQL con restricciones, migraciones y datos de prueba para que la integridad se cumpla desde la base de datos. | E1 Plataforma | Must | 8 | S1 | Pendiente |
 | HU-01 | Como usuario, quiero iniciar sesión según mi rol para acceder solo a las funciones permitidas. (RF-01) | E1 Plataforma | Must | 5 | S2 | Pendiente |
 | HU-02 | Como administrador, quiero crear, editar y desactivar productos con categoría y marca para mantener el catálogo. (RF-02, RF-03) | E2 Catálogo | Must | 5 | S2 | Pendiente |
@@ -45,4 +45,5 @@ Fuente: informe general V4.1, sección 17.5. Se actualiza al final de cada sprin
 
 | Fecha | Cambio | Motivo |
 |---|---|---|
+| 06-12-2026 | Repositorio publicado en https://github.com/cindia17/nexus-stock-360; HE-04 pasa a En curso | Ya es posible configurar GitHub Actions |
 | 06-12-2026 | HE-01 dividida en HE-01 (3 pts, terminada) y HE-04 (2 pts, integración continua) | La integración continua requiere publicar el repositorio en GitHub, decisión postergada |
