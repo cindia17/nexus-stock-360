@@ -1,0 +1,7 @@
+﻿npm run lint (2026-12-06)
+
+> frontend@0.1.0 lint
+> eslint
+
+
+Resultado: sin errores ni advertencias.

@@ -1,0 +1,8 @@
+﻿-------------------------------------------------------------------------------
+Test set: cl.nexusstock.backend.BackendApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 13.21 s -- in cl.nexusstock.backend.BackendApplicationTests
+-------------------------------------------------------------------------------
+Test set: cl.nexusstock.backend.estado.EstadoControllerTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.462 s -- in cl.nexusstock.backend.estado.EstadoControllerTest
